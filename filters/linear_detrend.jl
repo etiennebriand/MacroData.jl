@@ -1,4 +1,4 @@
-function linear_detrend(y)
+function linear_detrend(data)
 
 	if typeof(data)==Data
         y=data.data

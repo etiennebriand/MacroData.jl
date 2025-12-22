@@ -1,4 +1,4 @@
-function quadratic_detrend(y)
+function quadratic_detrend(data)
 
 	if typeof(data)==Data
         y=data.data

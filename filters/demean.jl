@@ -1,4 +1,5 @@
-function demean(y)
+
+function demean(data)
 
     if typeof(data)==Data
         y=data.data
